@@ -146,6 +146,18 @@
       "versioning": "regex:^(?<major>\\d{4})-(?<minor>\\d{2})-(?<patch>\\d{2})T(?<build>\\d{2})-(?<revision>\\d{2})-\\d{2}Z$",
       "commitMessageLowerCase": "never",
       "commitMessageExtra": "to {{{newValue}}}"
+    },
+    {
+      "matchManagers": ["woodpecker"],
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ghcr.io/trim21/s3-as-cache", "ghcr.io/trim21/ci"],
+      "pinDigests": true
+    },
+    {
+      "matchManagers": ["woodpecker"],
+      "semanticCommitType": "ci",
+      "semanticCommitScope": "",
+      "groupName": "woodpecker images"
     }
   ],
   "vulnerabilityAlerts": {
