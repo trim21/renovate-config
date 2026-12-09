@@ -1,0 +1,26 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "rangeStrategy": "pin",
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["/(^|\\/)dprint\\.jsonc?$/"],
+      "matchStrings": [
+        "\"npm:(?<depName>@?[^@\\s\"]+)@(?<currentValue>[^\"]+)\""
+      ],
+      "datasourceTemplate": "npm",
+      "depTypeTemplate": "dprint"
+    }
+  ],
+  "packageRules": [
+    {
+      "matchDatasources": ["github-tags"],
+      "matchPackageNames": ["trim21/dprint-pre-commit"],
+      "versioning": "pep440"
+    },
+    {
+      "groupName": "dprint",
+      "matchDepTypes": ["dprint"]
+    }
+  ]
+}
