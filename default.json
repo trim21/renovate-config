@@ -155,6 +155,7 @@
     },
     {
       "matchPackageNames": ["ghcr.io/trim21/s3-as-cache"],
+      "extractVersion": "^(?<version>\\d+\\.\\d+\\.\\d+\\.\\d+)$",
       "versioning": "pep440"
     },
     {
