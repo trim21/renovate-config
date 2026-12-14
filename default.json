@@ -150,7 +150,7 @@
     {
       "matchManagers": ["woodpecker"],
       "matchDatasources": ["docker"],
-      "matchPackageNames": ["ghcr.io/trim21/s3-as-cache", "ghcr.io/trim21/ci"],
+      "matchPackageNames": ["ghcr.io/trim21/s3-as-cache"],
       "pinDigests": true
     },
     {
