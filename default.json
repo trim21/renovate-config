@@ -154,6 +154,10 @@
       "pinDigests": true
     },
     {
+      "matchPackageNames": ["ghcr.io/trim21/s3-as-cache"],
+      "versioning": "pep440"
+    },
+    {
       "matchManagers": ["woodpecker"],
       "semanticCommitType": "ci",
       "semanticCommitScope": "",
