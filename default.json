@@ -161,7 +161,8 @@
     {
       "matchDatasources": ["docker"],
       "matchPackageNames": ["ghcr.io/trim21/ci"],
-      "versioning": "regex:^(?:(?<major>\\d{4})\\.(?<minor>\\d{2})\\.(?<patch>\\d{2})\\.(?<build>\\d+)|latest)$"
+      "versioning": "regex:^(?:(?<major>\\d{4})\\.(?<minor>\\d{2})\\.(?<patch>\\d{2})\\.(?<build>\\d+)|latest)$",
+      "maxMajorIncrement": 0
     },
     {
       "matchDatasources": ["docker"],
