@@ -159,6 +159,17 @@
       "versioning": "pep440"
     },
     {
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ghcr.io/trim21/ci"],
+      "versioning": "regex:^(?:(?<major>\\d{4})\\.(?<minor>\\d{2})\\.(?<patch>\\d{2})\\.(?<build>\\d+)|latest)$"
+    },
+    {
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ghcr.io/trim21/ci"],
+      "matchUpdateTypes": ["digest"],
+      "enabled": false
+    },
+    {
       "matchManagers": ["woodpecker"],
       "semanticCommitType": "ci",
       "semanticCommitScope": "",
